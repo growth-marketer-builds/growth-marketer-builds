@@ -1,6 +1,6 @@
-# Growth marketing and go-to-market leader, building with AI
+# Marketing, growth and go-to-market leader, building with AI
 
-I lead marketing, growth marketing and go-to-market (GTM). Everything here I designed and shipped myself with Claude Code, starting with a problem that slows down marketing at every regulated company: getting copy through compliance.
+I lead marketing, growth and go-to-market (GTM). Everything here I designed and shipped myself with Claude Code, starting with a problem that slows down marketing at every regulated company: getting copy through compliance.
 
 ## PromoProof
 
