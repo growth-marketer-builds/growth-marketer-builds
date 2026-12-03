@@ -1,6 +1,22 @@
 # Marketing, growth and go-to-market leader, building with AI
 
-I lead marketing, growth and go-to-market (GTM). Everything here I designed and shipped myself with Claude Code, starting with a problem that slows down marketing at every regulated company: getting copy through compliance.
+I lead marketing, growth and go-to-market (GTM). Everything here I designed and shipped myself with Claude Code, each one built around a problem marketing teams hit every week.
+
+## AnswerProof
+
+[![AnswerProof stepping through five made-up brands, a software company, a crypto exchange, a bank, a payments app and a wealth manager, each showing an AI assistant's answer with wrong facts and risky claims marked and numbered beside the brand's own facts](https://github.com/growth-marketer-builds/answerproof/raw/main/docs/images/showcase.gif)](https://growth-marketer-builds.github.io/answerproof/)
+
+See what AI assistants tell your customers about you, and fix what they get wrong. Give it your brand's facts and paste in what ChatGPT, Claude or Gemini said, and AnswerProof marks every problem, shows who got recommended instead and writes the FAQ that fixes it.
+
+Made for marketing, growth and go-to-market teams at software companies, consumer brands, banks, fintechs, payments apps, crypto exchanges and wealth managers.
+
+- **Checks every answer against your own facts:** wrong facts, risky claims, missing risk warnings, old prices, and answers that recommend a rival without naming you
+- **Tested blind and published as it ran:** 17 of 26 planted problems on the first run, now 26 of 26 with no false alarms, with every miss and fix written up
+- **Writes the fix:** an FAQ with the markup assistants read, plus a Word report and a spreadsheet
+- **Runs every week** in GitHub Actions and flags a must-fix answer before a customer sees it
+- **Runs entirely in the browser,** so your facts and answers never leave your machine
+
+**[Try AnswerProof](https://growth-marketer-builds.github.io/answerproof/)** · [See how it was built and tested](https://github.com/growth-marketer-builds/answerproof)
 
 ## PromoProof
 
