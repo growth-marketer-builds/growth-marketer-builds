@@ -10,7 +10,7 @@ A free compliance pre-check for financial marketing. Paste a post, email, ad, we
 
 Made for marketing, content, social and PR teams at hedge funds, asset and wealth managers, banks, brokers and trading apps, crypto exchanges, payments firms and fintechs, and the agencies and compliance teams who work with them.
 
-- **261 rules across nine markets:** the UK, US, EU, Canada, Singapore, Hong Kong, Australia, the UAE and Saudi Arabia, each linked to the official source
+- **263 rules across nine markets:** the UK, US, EU, Canada, Singapore, Hong Kong, Australia, the UAE and Saudi Arabia, each linked to the official source
 - **Tested on 256 ads written by reviewers who never saw the rules,** a fresh set for every market: all 462 planted problems caught, with no must-fix flags on the clean ads
 - **Fixes, not just flags:** one-click fixes, one list of every change for the writer, and a Word file with tracked changes
 - **A sign-off record** of who approved what and when, with a fingerprint of the exact text
