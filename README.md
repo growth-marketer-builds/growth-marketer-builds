@@ -20,7 +20,7 @@ Made for marketing, growth and go-to-market teams at software companies, consume
 
 ## PromoProof
 
-[![PromoProof cycling through a LinkedIn post, a newsletter, a video script, a blog, a press release and a web page, each marked up with numbered problems and dashed lines where a warning is missing](https://github.com/growth-marketer-builds/promoproof/raw/main/docs/images/formats.gif)](https://growth-marketer-builds.github.io/promoproof/)
+[![PromoProof cycling through a LinkedIn post, a newsletter, a video script, a blog, a press release and a web page, each marked up with numbered problems and dashed lines where a warning is missing](https://github.com/growth-marketer-builds/promoproof/raw/main/docs/images/showcase.gif)](https://growth-marketer-builds.github.io/promoproof/)
 
 A free compliance pre-check for financial marketing. Paste a post, email, ad, web page or script, and PromoProof marks what a regulator would likely object to, explains the rule and writes the fix.
 
