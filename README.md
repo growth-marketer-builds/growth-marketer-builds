@@ -10,8 +10,8 @@ A free compliance pre-check for financial marketing. Paste a post, email, ad, we
 
 Made for marketing, content, social and PR teams at hedge funds, asset and wealth managers, banks, brokers and trading apps, crypto exchanges, payments firms and fintechs, and the agencies and compliance teams who work with them.
 
-- **263 rules across nine markets:** the UK, US, EU, Canada, Singapore, Hong Kong, Australia, the UAE and Saudi Arabia, each linked to the official source
-- **Tested on 256 ads written by reviewers who never saw the rules,** a fresh set for every market: all 462 planted problems caught, with no must-fix flags on the clean ads
+- **268 rules across nine markets:** the UK, US, EU, Canada, Singapore, Hong Kong, Australia, the UAE and Saudi Arabia, each linked to the official source
+- **Tested on 256 ads written by AI reviewers who never saw the rules,** a fresh set for every market, with every gap they found fixed at its root and kept as a permanent test
 - **Fixes, not just flags:** one-click fixes, one list of every change for the writer, and a Word file with tracked changes
 - **A sign-off record** of who approved what and when, with a fingerprint of the exact text
 - **Runs entirely in the browser,** so no copy leaves the user's machine unless they turn on the optional AI second read
@@ -28,7 +28,7 @@ Made for marketing, growth and go-to-market teams at software companies, consume
 
 - **Checks every answer against your own facts:** wrong facts, risky claims, missing risk warnings, old prices, and answers that recommend a rival without naming you
 - **Numbers you can repeat:** questions that name you are counted apart from ones that don't, and every report says how it was checked
-- **Tested in the open:** 147 of 147 planted problems caught across four test sets, two written by reviewers who never saw the checks, with no false alarms
+- **Tested in the open:** four test sets, two written by AI reviewers who never saw the checks, plus 29 real assistant answers labelled by hand, with every gap fixed at its root and kept as a permanent test
 - **Writes the fix:** an FAQ with the markup assistants read, plus a Word report and a spreadsheet
 - **Runs every week** in GitHub Actions and flags a must-fix answer before a customer sees it
 
