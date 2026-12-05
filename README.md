@@ -10,7 +10,7 @@ A free compliance pre-check for financial marketing. Paste a post, email, ad, we
 
 Made for marketing, content, social and PR teams at hedge funds, asset and wealth managers, banks, brokers and trading apps, crypto exchanges, payments firms and fintechs, and the agencies and compliance teams who work with them.
 
-- **268 rules across nine markets:** the UK, US, EU, Canada, Singapore, Hong Kong, Australia, the UAE and Saudi Arabia, each linked to the official source
+- **288 rules across nine markets:** the UK, US, EU, Canada, Singapore, Hong Kong, Australia, the UAE and Saudi Arabia, each linked to the official source
 - **Tested on 256 ads written by AI reviewers who never saw the rules,** a fresh set for every market, with every gap they found fixed at its root and kept as a permanent test
 - **Fixes, not just flags:** one-click fixes, one list of every change for the writer, and a Word file with tracked changes
 - **A sign-off record** of who approved what and when, with a fingerprint of the exact text
@@ -33,3 +33,19 @@ Made for marketing, growth and go-to-market teams at software companies, consume
 - **Runs every week** in GitHub Actions and flags a must-fix answer before a customer sees it
 
 **[Try FairAnswer](https://growth-marketer-builds.github.io/fairanswer/)** · [See how it was built and tested](https://github.com/growth-marketer-builds/fairanswer)
+
+## FairPipeline
+
+[![FairPipeline's one-page board summary for Orrinvale, a made-up software company: the commit, the target and the stretch, the chance of hitting the target on the plan and on the company's own deals history, what could knock it off course, and when the money lands each month](https://github.com/growth-marketer-builds/fairpipeline/raw/main/docs/images/board-page.png)](https://growth-marketer-builds.github.io/fairpipeline/)
+
+See the odds of hitting your new bookings target before the board asks. Give each channel a low, likely and high value, and FairPipeline runs the plan 4,000 times, shows the chance of hitting the number, finds the assumption it leans on most, and writes the one-page summary for the meeting.
+
+Made for marketing leads, founders and revenue teams who plan next year's pipeline in a spreadsheet and get asked "how sure are you?".
+
+- **The odds, not one number:** a bad year, the middle and a good year, with one shared market mood per run so a bad year hits every channel at once
+- **Your own history:** reads a deals export from HubSpot, Salesforce, Pipedrive or a spreadsheet and runs the plan again on what really happened
+- **A board room that has to show its working:** the CFO, the CEO, the Head of Sales, an investor and a buyer each challenge a number, and every challenge runs its fix with the chance before and after
+- **Checked twice:** a second simulator written separately from the method page, plus plans worked out by hand, must agree with the engine
+- **Runs entirely in the browser,** so no plan leaves the user's machine unless they turn on the optional AI board room
+
+**[Try FairPipeline](https://growth-marketer-builds.github.io/fairpipeline/)** · [See how it was built and tested](https://github.com/growth-marketer-builds/fairpipeline)
