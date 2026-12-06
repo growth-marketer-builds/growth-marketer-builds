@@ -40,7 +40,7 @@ Made for marketing, growth and go-to-market teams at software companies, consume
 
 [![FairPipeline stepping through an example software company: its channels, the chance of hitting the target, the running total of when the money lands passing the target in November, what moves the odds most, two what-ifs stacked, a board room challenge tried with one click, and the one-page board page](https://github.com/growth-marketer-builds/fairpipeline/raw/main/docs/images/showcase.gif)](https://growth-marketer-builds.github.io/fairpipeline/)
 
-See the odds of hitting your new bookings target before the board asks. Give each channel a low, likely and high value, and FairPipeline plays next year out 4,000 times, each a possible year with every number picked from your ranges. The share of those 4,000 years that hit the target is your chance. It also finds the assumption the plan leans on most and writes the one-page summary for the meeting.
+See the odds of hitting your new bookings target before the board asks. Give each channel a low, likely and high value, and FairPipeline plays out 4,000 possible years, each with every number picked from your ranges. The share of those 4,000 years that hit the target is your chance. It also finds the assumption the plan leans on most and writes the one-page summary for the meeting.
 
 Made for marketing leads, founders and revenue teams who plan next year's pipeline in a spreadsheet and get asked "how sure are you?".
 
