@@ -16,7 +16,7 @@ I lead marketing, growth and go-to-market (GTM). In December 2026 I built three 
 
 ## FairPromo: catch what a regulator would likely flag, before you hit send
 
-[![FairPromo cycling through a LinkedIn post, a newsletter, a video script, a blog, a press release and a web page from example firms, each marked up with numbered problems and dashed boxes where a warning is missing, with the fix for each beside it](https://github.com/growth-marketer-builds/fairpromo/raw/main/docs/images/showcase.gif)](https://growth-marketer-builds.github.io/fairpromo/)
+[![The FairPromo page cycling through a LinkedIn post, a newsletter, a video script, a blog, a press release and a web page from example firms, each marked up with numbered problems and dashed boxes where a warning is missing, with the fix for each, while the list of rules it checks lights up the ones each example was checked against](https://github.com/growth-marketer-builds/fairpromo/raw/main/docs/images/showcase.gif)](https://growth-marketer-builds.github.io/fairpromo/)
 
 Paste an ad, post, email or script. FairPromo checks it against 296 rules from nine markets, names the rule and its source for every flag, and rewrites the line in one click.
 
@@ -29,7 +29,7 @@ Paste an ad, post, email or script. FairPromo checks it against 296 rules from n
 
 ## FairAnswer: find out what ChatGPT gets wrong about you, then fix it on your own site
 
-[![FairAnswer stepping through five example brands, a software company, a crypto exchange, a bank, a payments app and a wealth manager, each showing a customer's question, the assistant's answer with wrong facts and risky claims marked, and the brand's own facts beside each problem](https://github.com/growth-marketer-builds/fairanswer/raw/main/docs/images/showcase.gif)](https://growth-marketer-builds.github.io/fairanswer/)
+[![The FairAnswer page stepping through five example brands, a software company, a crypto exchange, a bank, a payments app and a wealth manager, each showing a customer's question, the assistant's answer with wrong facts and risky claims marked, and the brand's own facts beside each problem, next to the list of assistants it reads answers from](https://github.com/growth-marketer-builds/fairanswer/raw/main/docs/images/showcase.gif)](https://growth-marketer-builds.github.io/fairanswer/)
 
 Paste what an AI assistant told a customer. FairAnswer checks every line against your facts, finds the line on your own site that disagrees with them, drafts the fix and re-tests the page.
 
@@ -42,7 +42,7 @@ Paste what an AI assistant told a customer. FairAnswer checks every line against
 
 ## FairPipeline: see the odds of hitting your new bookings target
 
-[![FairPipeline stepping through an example software company: the 75% chance of hitting its target with a bad year, the middle and a good year, its channels, when the money lands, what moves the odds most, two what-ifs stacked, a board room challenge tried with one click, and the one-page board page](https://github.com/growth-marketer-builds/fairpipeline/raw/main/docs/images/showcase.gif)](https://growth-marketer-builds.github.io/fairpipeline/)
+[![FairPipeline stepping through an example software company: the start page, the 75% chance of hitting its target with a bad year, the middle and a good year, its channels, when the money lands, what moves the odds most, two what-ifs stacked, a board room challenge tried with one click, and the one-page board page](https://github.com/growth-marketer-builds/fairpipeline/raw/main/docs/images/showcase.gif)](https://growth-marketer-builds.github.io/fairpipeline/)
 
 Give each channel a lowest, a likely and a highest number. FairPipeline tries 4,000 scenarios for your year and shows the share that hit the target.
 
