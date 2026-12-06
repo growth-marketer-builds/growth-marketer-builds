@@ -35,7 +35,7 @@ Paste what an AI assistant told a customer. FairAnswer checks every line against
 
 - **Catches what costs you customers:** wrong prices, risky claims, missing risk warnings, and answers that recommend a rival instead of you
 - **Honest by design:** a line it has no fact for comes back "Not checked", never waved through
-- **Tested on real answers:** 65 ChatGPT, Claude and Gemini answers about real companies, labelled by hand and kept private
+- **Tested on real answers:** 65 ChatGPT, Claude and Gemini answers about real companies, each checked by hand (the companies are not named, to be fair to them)
 - **Can run every week** in GitHub Actions with your own AI keys, and fails the run on a must-fix answer
 
 **[Try FairAnswer](https://growth-marketer-builds.github.io/fairanswer/)** · [How it was built and tested](https://github.com/growth-marketer-builds/fairanswer)
