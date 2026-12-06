@@ -6,7 +6,7 @@ I lead marketing, growth and go-to-market (GTM). Everything here I designed and 
 
 [![FairPromo cycling through a LinkedIn post, a newsletter, a video script, a blog, a press release and a web page, each marked up with numbered problems and dashed lines where a warning is missing](https://github.com/growth-marketer-builds/fairpromo/raw/main/docs/images/showcase.gif)](https://growth-marketer-builds.github.io/fairpromo/)
 
-Catch what a regulator would likely flag, before you hit send. Paste an ad, post, email or script, and FairPromo checks it against 296 rules from nine markets, names the rule and source for every flag, and offers a fix you can apply in one click. Then a panel of simulated readers, from the regulator to a consumer journalist, pulls apart whatever is left.
+Catch what a regulator would likely flag, before you hit send. Paste an ad, post, email or script, and FairPromo checks it against 296 rules from nine markets, names the rule and source for every flag, and offers a fix you can apply in one click. Then a simulated panel (your CMO and Chief Compliance Officer, the regulator, a first-time customer and a consumer journalist) pulls apart whatever is left.
 
 Made for marketing, content, social and PR teams at hedge funds, asset and wealth managers, banks, brokers and trading apps, crypto exchanges, payments firms and fintechs, and the agencies and compliance teams who work with them.
 
@@ -23,7 +23,7 @@ Made for marketing, content, social and PR teams at hedge funds, asset and wealt
 
 [![FairAnswer stepping through five example brands, a software company, a crypto exchange, a bank, a payments app and a wealth manager, each showing an AI assistant's answer with wrong facts and risky claims marked and numbered beside the brand's own facts](https://github.com/growth-marketer-builds/fairanswer/raw/main/docs/images/showcase.gif)](https://growth-marketer-builds.github.io/fairanswer/)
 
-Find out what ChatGPT gets wrong about you, then fix it on your own site. Paste what an AI assistant told a customer, and FairAnswer checks every line against your facts, finds the sentence on your own site that likely taught it the error, then drafts and re-tests the fix. Then a panel of simulated readers, from your compliance lead to a sceptical board member, pulls the report apart before anyone else does.
+Find out what ChatGPT gets wrong about you, then fix it on your own site. Paste what an AI assistant told a customer, and FairAnswer checks every line against your facts, finds the sentence on your own site that likely taught it the error, then drafts and re-tests the fix. Then a simulated C-suite (your CEO, CMO and Chief Compliance Officer), a customer and a sceptical board member pull the report apart before anyone else does.
 
 Made for marketing, growth and go-to-market teams at software companies, consumer brands, banks, fintechs, payments apps, crypto exchanges and wealth managers.
 
@@ -40,14 +40,14 @@ Made for marketing, growth and go-to-market teams at software companies, consume
 
 [![FairPipeline stepping through an example software company: its channels, the chance of hitting the target, the running total of when the money lands passing the target in November, what moves the odds most, two what-ifs stacked, a board room challenge tried with one click, and the one-page board page](https://github.com/growth-marketer-builds/fairpipeline/raw/main/docs/images/showcase.gif)](https://growth-marketer-builds.github.io/fairpipeline/)
 
-See the odds of hitting your new bookings target before the board asks. Give each channel a low, likely and high value, and FairPipeline tries 4,000 scenarios for your year and shows the share that hit the target. Then a simulated board (the CFO, the CEO, the Head of Sales, an investor and a buyer) pulls the plan apart with your own deals, and every challenge shows how your odds move.
+See the odds of hitting your new bookings target before the board asks. Give each channel a low, likely and high value, and FairPipeline tries 4,000 scenarios for your year and shows the share that hit the target. Then a simulated board (the CFO, the CEO, the CRO, an investor and a buyer) pulls the plan apart with your own deals, and every challenge shows how your odds move.
 
 Made for marketing leads, founders and revenue teams who plan next year's pipeline in a spreadsheet and get asked "how sure are you?".
 
 - **What is different:** every number is explained in plain words, and the AI board room has to show its working: each number it quotes is checked against your plan before it gets a tick
 - **The odds, not one number:** a bad year (P10), the middle (P50) and a good year (P90), with one shared market mood per scenario so a bad year hits every channel at once
 - **Your own history:** reads a deals export from HubSpot, Salesforce, Pipedrive, Close or a spreadsheet and runs the plan again on what really happened
-- **A board room that has to show its working:** the CFO, the CEO, the Head of Sales, an investor and a buyer each challenge a number, and every challenge runs its fix with the chance before and after
+- **A board room that has to show its working:** the CFO, the CEO, the CRO, an investor and a buyer each challenge a number, and every challenge runs its fix with the chance before and after
 - **Checked twice:** a second simulator written separately from the method page, plus plans worked out by hand, must agree with the engine
 - **Runs entirely in the browser,** so no plan leaves the user's machine unless they turn on the optional AI board room
 
