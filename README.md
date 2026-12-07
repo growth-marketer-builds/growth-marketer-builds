@@ -1,6 +1,6 @@
 # Growth and go-to-market leader for AI, fintech, crypto and B2B SaaS
 
-I lead marketing, growth and go-to-market (GTM). In December 2026 I built three free tools with Claude Code to show how I think about buyers, risk and proof. Each one reads your work the way its toughest reader will, a regulator, an AI assistant or the board, and shows you the fix before they see it. Every commit is public.
+I lead marketing, growth and go-to-market (GTM). Each of these tools fixes a problem I kept running into on the marketing side: copy stuck for days in compliance review, AI assistants telling customers the wrong things about a brand, and bookings plans that reach the board as one number with no odds. I built all three with Claude Code in December 2026 to show how I work: start from the buyer, prove every claim, and ship. Every commit is public.
 
 **What the work shows**
 
